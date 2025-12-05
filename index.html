@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Port Scanner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="image-section">
+            <img src="background-image.jpg.png" alt="Background Image">
+        </div>
+        <div class="form-section">
+            <h1>Network Port Scanner</h1>
+            <form id="portScannerForm">
+                <label for="target">Target IP or URL:</label>
+                <input type="text" id="target" name="target" placeholder="Enter IP or URL" required>
+
+                <label for="startPort">Start Port:</label>
+                <input type="number" id="startPort" name="startPort" placeholder="Enter start port" required>
+
+                <label for="endPort">End Port:</label>
+                <input type="number" id="endPort" name="endPort" placeholder="Enter end port" required>
+
+                <button type="button" id="scanButton">Scan</button>
+            </form>
+            <div id="result">
+                <h2>Scan Results:</h2>
+                <pre id="resultText"></pre>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
